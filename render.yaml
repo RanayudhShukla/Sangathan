@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: sangathan-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    rootDir: server
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        value: mongodb+srv://11gamermin_db_user:U1D2N7ctetPSjeFk@cluster0.hgjgwex.mongodb.net/teamflow?appName=Cluster0
+      - key: JWT_SECRET
+        value: super_secret_access_token_key_12345
+      - key: JWT_REFRESH_SECRET
+        value: super_secret_refresh_token_key_67890
+      - key: JWT_ACCESS_EXPIRY
+        value: 15m
+      - key: JWT_REFRESH_EXPIRY
+        value: 7d
+      - key: CLIENT_URL
+        value: https://sangathan-workspace.vercel.app
