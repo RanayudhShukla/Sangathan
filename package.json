@@ -1,0 +1,22 @@
+{
+  "name": "teamflow-root",
+  "version": "1.0.0",
+  "description": "TeamFlow Multi-Tenant SaaS Root Workspace",
+  "scripts": {
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install --legacy-peer-deps",
+    "install-all": "npm run install:server && npm run install:client",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "npx concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build:server": "echo \"Server has no build step\"",
+    "build:client": "cd client && npm run build",
+    "build": "npm run build:client",
+    "test": "cd server && npm run test",
+    "seed": "cd server && npm run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "private": true
+}

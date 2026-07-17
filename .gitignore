@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Local env secrets
+.env
+.env.local
+
+# Production builds
+dist/
+build/
+
+# IDE and system files
+.DS_Store
+.vercel/
+.agents/
+
+# Local uploads
+server/uploads/*
+!server/uploads/.gitkeep
